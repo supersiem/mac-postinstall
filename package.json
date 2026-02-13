@@ -1,0 +1,14 @@
+{
+  "name": "mac-postinstall-setup-script",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "prompts": "^2.4.2"
+  }
+}
